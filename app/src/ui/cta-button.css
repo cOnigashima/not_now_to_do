@@ -1,0 +1,32 @@
+.cta-button {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid rgba(125, 114, 101, 0.2);
+  border-radius: 12px;
+  background: var(--color-accent);
+  color: #fcfaf7;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  box-shadow: 0 8px 20px rgba(98, 90, 82, 0.18);
+  transition: transform 120ms ease, box-shadow 120ms ease, opacity 120ms ease;
+}
+
+.cta-button:focus-visible {
+  outline: 2px solid rgba(125, 114, 101, 0.4);
+  outline-offset: 2px;
+}
+
+.cta-button:hover {
+  background: #cf9379;
+}
+
+.cta-button:active {
+  transform: translateY(1px);
+  box-shadow: 0 4px 12px rgba(98, 90, 82, 0.2);
+}
+
+.cta-button:disabled {
+  opacity: 0.65;
+  box-shadow: none;
+}
